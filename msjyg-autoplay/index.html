@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <base href="https://dbqb-demo-20261023.oss-cn-hangzhou.aliyuncs.com/msjyg-autoplay-20261203/">
+  <meta charset="utf-8">
+
+  <title>Cocos Creator | CookGame</title>
+
+  <!--http://www.html5rocks.com/en/mobile/mobifying/-->
+  <meta name="viewport"
+        content="width=device-width,user-scalable=no,initial-scale=1,minimum-scale=1,maximum-scale=1,minimal-ui=true"/>
+
+  <!--https://developer.apple.com/library/safari/documentation/AppleApplications/Reference/SafariHTMLRef/Articles/MetaTags.html-->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="format-detection" content="telephone=no">
+
+  <!-- force webkit on 360 -->
+  <meta name="renderer" content="webkit"/>
+  <meta name="force-rendering" content="webkit"/>
+  <!-- force edge on IE -->
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+  <meta name="msapplication-tap-highlight" content="no">
+
+  <!-- force full screen on some browser -->
+  <meta name="full-screen" content="yes"/>
+  <meta name="x5-fullscreen" content="true"/>
+  <meta name="360-fullscreen" content="true"/>
+
+  <!--fix fireball/issues/3568 -->
+  <!--<meta name="browsermode" content="application">-->
+  <meta name="x5-page-mode" content="app">
+
+  <!--<link rel="apple-touch-icon" href=".png" />-->
+  <!--<link rel="apple-touch-icon-precomposed" href=".png" />-->
+
+  <link rel="stylesheet" type="text/css" href="style.02f4a.css"/>
+
+</head>
+<body>
+  <div id="GameDiv" cc_exact_fit_screen="true">
+      <div id="Cocos3dGameContainer">
+        <canvas id="GameCanvas" oncontextmenu="event.preventDefault()" tabindex="99"></canvas>
+      </div>
+    </div>
+  
+
+<!-- Polyfills bundle. -->
+
+<script src="src/polyfills.bundle.5adbf.js" charset="utf-8"> </script>
+
+
+<!-- SystemJS support. -->
+<script src="src/system.bundle.543e6.js" charset="utf-8"> </script>
+
+<!-- Import map -->
+<script src="src/import-map.9188f.json" type="systemjs-importmap" charset="utf-8"> </script>
+
+<script>
+    System.import('./index.89ea3.js').catch(function(err) { console.error(err); })
+</script>
+
+<!-- Production autoplay: helpers load first, then the driver and its autostart entry. -->
+<script src="lib/human.js" charset="utf-8"></script>
+<script src="lib/queue.js" charset="utf-8"></script>
+<script src="lib/drag-start.js" charset="utf-8"></script>
+<script src="lib/win-state.js" charset="utf-8"></script>
+<script src="lib/chain-ready.js" charset="utf-8"></script>
+<script src="lib/erase-scan.js" charset="utf-8"></script>
+<script src="lib/drag-target.js" charset="utf-8"></script>
+<script src="lib/choice-gate.js" charset="utf-8"></script>
+<script src="lib/click-eggs.js" charset="utf-8"></script>
+<script src="lib/hint-target.js" charset="utf-8"></script>
+<script src="lib/whack-a-mole.js" charset="utf-8"></script>
+<script src="lib/shoot-fish.js" charset="utf-8"></script>
+<script src="lib/touch-event.js" charset="utf-8"></script>
+<script src="lib/preload-memory.js" charset="utf-8"></script>
+<script src="lib/context-recovery.js" charset="utf-8"></script>
+<script src="lib/release-assets.js" charset="utf-8"></script>
+<script src="lib/wrong-pick.js" charset="utf-8"></script>
+<script src="lib/win-counter.js" charset="utf-8"></script>
+<script src="lib/home-tip-remover.js?v=20261203-2" charset="utf-8"></script>
+<script src="inject/msjyg-autoplay.js" charset="utf-8"></script>
+<script src="autoplay-entry.js" charset="utf-8"></script>
+
+</body>
+</html>
